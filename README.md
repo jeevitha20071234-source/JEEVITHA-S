@@ -1,7 +1,6 @@
 #include <iostream>
 #include <fstream>
 using namespace std;
-
 struct Student
 {
     int id;
@@ -10,7 +9,6 @@ struct Student
     char department[30];
     char phone[15];
 };
-
 int main()
 {
     Student s;
