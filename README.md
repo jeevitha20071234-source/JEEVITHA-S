@@ -1,19 +1,22 @@
-#include<iostream>
-#include<fstream>
+```cpp
+#include <iostream>
+#include <fstream>
 using namespace std;
+
 struct Student
 {
-    int id;
+    int id;   
     char name[30];
     int age;
     char department[30];
     char phone[15];
 };
+
 int main()
 {
-    Student s;
-    int choice, searchId;
 
+    Student s;
+    int choice, searchId;    
     do
     {
         cout << "\n========== STUDENT MANAGEMENT SYSTEM ==========\n";
@@ -175,3 +178,4 @@ int main()
 
     return 0;
 }
+```
